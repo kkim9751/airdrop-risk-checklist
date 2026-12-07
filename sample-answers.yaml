@@ -1,0 +1,20 @@
+# 示例：一个「积分不是代币、宣传却像空投」的项目评估。
+# Example: a points program whose terms say the points are not tokens,
+# while marketing still hints at an airdrop. Not a real project.
+
+official_domain: yes
+contract_verified: yes
+tos_reviewed: yes
+points_cancellable: yes
+marketing_vs_tokenomics: yes
+tge_changed: no
+high_dilution: yes
+nft_no_utility: yes
+isolated_wallet: yes
+wallet_key_export_only: yes
+import_main_wallet: no
+signatures_are_proof_only: yes
+seed_guessing_bounty: no
+pay_to_play_offchain: no
+invite_farming: yes
+isolated_account: yes

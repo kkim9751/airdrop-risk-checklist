@@ -1,0 +1,18 @@
+{
+  "official_domain": true,
+  "contract_verified": true,
+  "tos_reviewed": true,
+  "points_cancellable": true,
+  "marketing_vs_tokenomics": true,
+  "tge_changed": false,
+  "high_dilution": true,
+  "nft_no_utility": true,
+  "isolated_wallet": true,
+  "wallet_key_export_only": true,
+  "import_main_wallet": false,
+  "signatures_are_proof_only": true,
+  "seed_guessing_bounty": false,
+  "pay_to_play_offchain": false,
+  "invite_farming": true,
+  "isolated_account": true
+}
